@@ -23,3 +23,9 @@ To climate change deniers climate change is a macro scale of what is happening o
 
 Business vs Policy and democratic system change
 Business is often hailed as solution to need to live more sustainably, new technology and inventions are proposed such as the stationary bycle elecricity generatator designed by (person who did 5 hour energy).
+
+The power of google,
+
+67 of the 100 largest institutions in the world are company's.
+
+Banks that lend to the government - US banks and the deceptive naming of their banks to seen publically owned when they are actually owned by private institutions.
