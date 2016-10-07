@@ -19,6 +19,6 @@ The latest P&I / Willis Towers Watson global 300 research, conducted in conjunct
 
 Sovereign pension funds continue to feature strongly in the ranking with 27 of them accounting for 28% of assets and totalling around US$4.2 trillion. The 115 public-sector funds in the research had assets of almost US$6 trillion in 2015 and account for 39% of the total. Private-sector industry funds (58) and corporate funds (100) account for 14% and 19%, respectively, of assets in the research."
 
-
+$152tn
 Willis Towers Watson
 http://www.watsonwyatt.com/europe/pubs/globalinvestment/render2.asp?id=12170
