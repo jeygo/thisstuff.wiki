@@ -1,1 +1,0 @@
-The available routes for young and those looking to gain work specific skills for a career With rising university fees, now deregulated to be over £9,000  private education companies are looking to fill the 
