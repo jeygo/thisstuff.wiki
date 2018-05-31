@@ -1,1 +1,0 @@
-mass participation more possible due to new technology, attitudes towards action on climate change far more radical than government, green party most popular policies 2015 general election, first past post redundant. 
