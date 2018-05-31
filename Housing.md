@@ -1,1 +1,0 @@
-We must stop our obsession with big houses. Affordable housing is not just a UK problem. 40% of Africans are without housing. 
